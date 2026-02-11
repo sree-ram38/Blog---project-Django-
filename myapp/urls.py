@@ -4,7 +4,7 @@ from .import views
 app_name = 'myapp'
 
 urlpatterns = [
-    path('',views.index, name="Index"),
+    path('/myapp/',views.index, name="Index"),
     path('detail/<str:slug>', views.detail, name="Detail"),
     # path('detail/', views.detail, name="Detail"),
     path('new_something_url',views.new_url_view, name='new_url'),
