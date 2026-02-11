@@ -1,10 +1,13 @@
 from django.urls import path
 from .import views
 
+
 app_name = 'myapp'
 
 urlpatterns = [
-    path('/myapp/',views.index, name="Index"),
+    path('',views.index, name="Index"),
+    # path('', include("myapp.urls")),
+
     path('detail/<str:slug>', views.detail, name="Detail"),
     # path('detail/', views.detail, name="Detail"),
     path('new_something_url',views.new_url_view, name='new_url'),

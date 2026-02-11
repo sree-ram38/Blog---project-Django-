@@ -20,5 +20,5 @@ handler404 = 'myproject.views.custom_page_not_found'
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('myapp/', include("myapp.urls") ) 
+    path('', include("myapp.urls") ) 
 ]
